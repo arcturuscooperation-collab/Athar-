@@ -4,13 +4,12 @@
 
 A bilingual (Arabic/English), mobile-first Progressive Web App that helps visitors explore UAE towns (launching with **Liwa**), travel safely, and spend directly with local families.
 
-Built for the **Tatweer Hackathon, Track 2: Community**.
 
 ---
 
 ## Try it
 
-**Live app:** https://arcturuscooperation-collab.github.io/Athar---Tatweer-/
+**Live app:** https://arcturuscooperation-collab.github.io/Athar-/
 
 Open it on a phone for the intended layout. It can be installed to the home screen, and SOS works offline.
 
@@ -172,4 +171,4 @@ Set `VITE_GOOGLE_PLACES_API_KEY` in `.env` for direct client testing across land
 
 ---
 
-*Athar: Tatweer Hackathon, Track 2 (Community).*
+*Athar. By Arcturus*
